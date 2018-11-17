@@ -1,1 +1,2 @@
-Welcome to the researchZenHubProject wiki!
+使えそうなものをまとめておきます。
+基本的に相対リンクにすることにより他のwikiにも反映させやすいようにします。
